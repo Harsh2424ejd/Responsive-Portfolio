@@ -1,4 +1,4 @@
-# Responsive Portfolio Website - Lab 3
+# Responsive Portfolio Website
 
 ## Description
 This is a one-page responsive personal portfolio website built using HTML5 and CSS3. The project demonstrates modern web design techniques including Flexbox, CSS Grid, Media Queries, and Animations.
@@ -13,3 +13,4 @@ This is a one-page responsive personal portfolio website built using HTML5 and C
 - HTML5
 
 - CSS3 (Flexbox, Grid, Keyframes)
+
